@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **React.js**
 
-- 👨‍💻 All of my projects are available at [https://udayarora-portfolio.netlify.app/](https://udayarora-portfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [https://udayarora.com](https://udayarora.com/)
 
 - 📫 How to reach me **Udayy1013@gmail.com**
 
