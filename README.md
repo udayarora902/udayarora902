@@ -1,15 +1,74 @@
-<h1 align="center">Hi 👋, I'm Uday Arora</h1>
-<h3 align="center">A passionate Full Stack developer</h3>
-
-- 🌱 I’m currently learning **React.js**
-
-- 👨‍💻 All of my projects are available at [https://udayarora.com](https://udayarora.com/)
-
-- 📫 How to reach me **Udayy1013@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="uday arora, backend engineer: AI agents, MCP servers" width="100%">
+  </picture>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="assets/typing.svg" alt="backend engineer · ships AI agents to production · MCP servers, RAG, text to SQL" width="80%">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
+  <a href="https://www.udayarora.com"><img src="assets/btn-portfolio.svg" alt="udayarora.com" height="40"></a>&nbsp;
+  <a href="https://www.udayarora.com/uday-arora-resume.pdf"><img src="assets/btn-resume.svg" alt="Resume" height="40"></a>&nbsp;
+  <a href="mailto:udayy1013@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"></a>
+</p>
+
+<h2 align="center">about</h2>
+
+<table align="center">
+  <tr>
+    <td width="66%" valign="middle"><img src="assets/terminal.svg" alt="whoami: backend engineer, 3 years in production, Gurugram. Sole backend developer at LaFetch serving 100K daily users. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%"></td>
+    <td width="34%" align="center" valign="middle"><img src="assets/avatar.svg" alt="cartoon of me with glasses" width="100%"></td>
+  </tr>
+</table>
+
+I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, TypeScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
+
+<p align="center">
+  <img src="assets/creatures.svg" alt="ten animated creatures: backend systems, AI agents, MCP servers, RAG and text to SQL, queues and workers, Redis caching, payments and webhooks, real time logistics, AWS and Docker, system design" width="100%">
+</p>
+
+<h2 align="center">selected work</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/tutcart"><img src="assets/card-tutcart.svg" alt="AI Tutor on RAG at Tutcart: manual review work down 60%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/stack.svg" alt="Stack: TypeScript, JavaScript, Python, Node.js, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+</p>
+
+<h2 align="center">activity</h2>
+
+<p align="center">
+  <img src="assets/stats/streak.svg" alt="contribution streak" width="100%">
+</p>
+<p align="center">
+  <img src="assets/stats/activity.svg" alt="contributions over the last 31 days" width="100%">
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/snake-dark.svg">
+    <img src="assets/stats/snake.svg" alt="snake eating my contribution graph" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="see you in the next commit" width="100%">
+</p>
+
+<sub>All art here is generated by <code>scripts/</code> and refreshed daily by a GitHub Action. Fonts: Outfit and JetBrains Mono (SIL Open Font License).</sub>
