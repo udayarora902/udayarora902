@@ -9,9 +9,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 ASSETS = os.path.join(ROOT, 'assets')
 
-CREAM, INK, PAPER = '#E8E5DD', '#0C0C0C', '#F4F2EC'
-PINK, HOT, YELLOW, ORANGE = '#FF4BB9', '#FF009D', '#FFFF5F', '#FF6100'
-TEAL, GREEN, LBLUE, LINE = '#00E6C3', '#90CD26', '#B3D3FF', '#9BD3EE'
+BG, PANEL, EDGE, DIM, TXT, SUB = '#0B0D0E', '#121517', '#262B2F', '#6B7378', '#E9ECEE', '#B9C0C4'
+GREEN, JS, BLUE, INK = '#4ADE80', '#F7DF1E', '#7DD3FC', '#0B0D0E'
 
 FONTS = {'sans': 'Outfit.ttf', 'mono': 'JetBrainsMono.ttf'}
 
@@ -68,3 +67,8 @@ def write(name, content):
     os.makedirs(os.path.dirname(os.path.join(ASSETS, name)), exist_ok=True)
     with open(os.path.join(ASSETS, name), 'w') as fh: fh.write(content)
     return f'assets/{name}'
+
+
+def panel(w, h, rx=24):
+    dots = '<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1E2326"/></pattern>'
+    return f'<defs>{dots}</defs><rect width="{w}" height="{h}" fill="{BG}"/><rect width="{w}" height="{h}" fill="url(#dots)"/><rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="{rx}" fill="none" stroke="{EDGE}" stroke-width="3"/>'
