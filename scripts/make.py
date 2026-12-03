@@ -14,7 +14,7 @@ LOG = [('POST', '/v1/orders', 201, 38, ''), ('GET', '/v1/riders/nearby', 200, 21
 def header():
     W, H = 1600, 440
     OK = GREEN
-    who, name, role = '$ whoami', 'Uday Arora', 'backend engineer. I build the systems behind 100K daily users.'
+    who, name, role = '$ whoami', 'Uday Arora', 'software engineer · backend & full stack'
     chips = ['javascript', 'node.js', 'postgres', 'redis', 'aws', 'ai agents']
     status = 'open to backend & full stack roles · remote or Delhi NCR'
     # left
@@ -59,13 +59,13 @@ def header():
     body = panel(W, H) + left + right
     logtext = ''.join(f'12:04:{i:02d}' for i in range(60)) + ''.join(f'{m} {p} {c} {ms}ms {t}' for m, p, c, ms, t in LOG)
     fonts = [('OS', 'sans', 600, name), ('OL', 'sans', 300, role), ('JM', 'mono', 500, who + ''.join(chips) + status + 'uday@prod:~$ tail -f access.log live p95 < 200ms users/day 100K' + logtext)]
-    return svg(W, H, body, fonts, css, 'Uday Arora, backend engineer', rx=24)
+    return svg(W, H, body, fonts, css, 'Uday Arora, software engineer', rx=24)
 
 
 
 # ---------------------------------------------------------------- typing line (SMIL, no external service)
 def typing():
-    lines = ['$ backend engineer', '> javascript, all the way down', '> ships AI agents to production', '> MCP servers · RAG · text to SQL',
+    lines = ['$ software engineer', '> backend & full stack', '> javascript, all the way down', '> ships AI agents to production', '> MCP servers · RAG · text to SQL',
              '> 100K daily users · p95 < 200ms', '> cut AWS costs by 30%']
     W, H, size, slot = 1000, 70, 34, 3.4
     cw = width('M', size, 'mono', 500)
@@ -84,12 +84,12 @@ def typing():
                    f'<g opacity="0">{vis}<text x="{x:.1f}" y="47" clip-path="url(#c{i})">{esc(t)}</text>'
                    f'<rect y="18" width="{cw * .6:.1f}" height="38" fill="{GREEN}" x="{x:.1f}"><animate attributeName="x" dur="{T}s" repeatCount="indefinite" calcMode="discrete" values="{cur_x}" keyTimes="{kt}"/></rect></g>')
     css = f'text{{font-family:JM;font-size:{size}px;fill:{GREEN}}}'
-    return svg(W, H, ''.join(out), [('JM', 'mono', 500, ''.join(lines))], css, 'backend engineer, AI agents, MCP servers')
+    return svg(W, H, ''.join(out), [('JM', 'mono', 500, ''.join(lines))], css, 'software engineer, backend and full stack, AI agents')
 
 
 # ---------------------------------------------------------------- terminal card
 def terminal():
-    rows = [('p', 'whoami'), ('o', 'backend engineer · 3 yrs in production · gurugram, india'),
+    rows = [('p', 'whoami'), ('o', 'software engineer · backend & full stack · 3 yrs in production'),
             ('p', 'cat now.txt'), ('o', 'sole backend dev @ LaFetch · quick commerce · 100K daily users'),
             ('p', 'cat stack.txt'), ('j', 'javascript  node.js  typescript  postgresql  redis  aws'), ('s', 'claude api  rag  mcp  bullmq  docker  next.js'),
             ('p', 'uptime'), ('g', 'p95 < 200ms · aws costs −30% · ~40% tickets solved by AI')]
@@ -113,49 +113,49 @@ def terminal():
     css = f'text{{font-family:JM;font-size:{size}px;white-space:pre}}.cur{{animation:b 1.1s steps(1) infinite}}@keyframes b{{50%{{opacity:0}}}}'
     body = (panel(W, H) + f'<line x1="0" y1="64" x2="{W}" y2="64" stroke="{EDGE}" stroke-width="2"/>'
             f'<text x="64" y="42" fill="{DIM}" style="font-size:22px">~/about · zsh</text>' + ''.join(out))
-    return svg(W, H, body, [('JM', 'mono', 400, text + '~/about · zsh')], css, 'whoami: backend engineer, 3 years in production', rx=24)
+    return svg(W, H, body, [('JM', 'mono', 400, text + '~/about · zsh')], css, 'whoami: software engineer, backend and full stack, 3 years in production', rx=24)
 
 
-# ---------------------------------------------------------------- architecture diagram with pulses
-NODES = {
-    'clients': (70, 240, 'clients', 'web · app · admin'),
-    'hooks': (70, 450, 'payment webhooks', 'razorpay · gokwik'),
-    'api': (470, 345, 'API', 'javascript · node.js'),
-    'redis': (870, 180, 'redis', 'cache · geo · locks'),
-    'pg': (870, 345, 'postgres', 'orders · events'),
-    'queue': (870, 510, 'bullmq', 'jobs · retries'),
-    'rider': (1250, 140, 'rider allocation', 'haversine · scoring'),
-    'agent': (1250, 280, 'support agent', 'claude api · tools'),
-    'sql': (1250, 420, 'text → sql', 'read only · llm'),
-    'mcp': (1250, 560, 'analytics mcp', '14 tools · claude'),
-}
-EDGES = [('clients', 'api'), ('hooks', 'api'), ('api', 'redis'), ('api', 'pg'), ('api', 'queue'),
-         ('redis', 'rider'), ('queue', 'rider'), ('queue', 'agent'), ('pg', 'sql'), ('pg', 'mcp')]
-AI = {'agent', 'sql', 'mcp'}
+STRIP_SRC = os.path.join(ROOT, 'art', 'creatures')
+CREATURES = ['backend-systems', 'ai-agents', 'mcp-servers', 'rag-text-to-sql', 'queues-workers',
+             'redis-caching', 'payments-webhooks', 'real-time-logistics', 'aws-docker', 'system-design']
 
 
-def diagram():
-    W, H, bw, bh = 1600, 690, 290, 92
-    out, text = [], ''
-    for i, (a, b) in enumerate(EDGES):
-        ax, ay = NODES[a][0] + bw, NODES[a][1] + bh / 2
-        bx, by = NODES[b][0], NODES[b][1] + bh / 2
-        mx = (ax + bx) / 2
-        d = f'M{ax},{ay} C{mx},{ay} {mx},{by} {bx},{by}'
-        out.append(f'<path id="e{i}" d="{d}" fill="none" stroke="{EDGE}" stroke-width="3"/>'
-                   f'<circle r="6" fill="{JS if b in AI else GREEN}"><animateMotion dur="{2.4 + (i % 3) * 0.5}s" begin="{-i * 0.37:.2f}s" repeatCount="indefinite"><mpath href="#e{i}"/></animateMotion></circle>')
-    for k, (x, y, t, sub) in NODES.items():
-        hi = JS if k in AI else (GREEN if k == 'api' else EDGE)
-        out.append(f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="12" fill="{PANEL}" stroke="{hi}" stroke-width="{3 if hi != EDGE else 2}"/>'
-                   f'<text x="{x + 24}" y="{y + 42}" class="n">{esc(t)}</text><text x="{x + 24}" y="{y + 72}" class="s">{esc(sub)}</text>')
-        text += t + sub
-    title, legend = '// how the pieces fit', 'requests'
-    body = (panel(W, H) + f'<text x="70" y="62" class="t">{esc(title)}</text>'
-            f'<circle cx="{W - 330}" cy="54" r="7" fill="{GREEN}"/><text x="{W - 314}" y="62" class="s">data</text>'
-            f'<circle cx="{W - 220}" cy="54" r="7" fill="{JS}"/><text x="{W - 204}" y="62" class="s">llm calls</text>' + ''.join(out))
-    css = f'.n{{font-family:OS;font-size:28px;fill:{TXT}}}.s{{font-family:JM;font-size:19px;fill:{DIM}}}.t{{font-family:JM;font-size:24px;fill:{DIM}}}'
-    return svg(W, H, body, [('OS', 'sans', 600, text), ('JM', 'mono', 400, text + title + 'data llm calls')], css,
-               'architecture: clients and payment webhooks into a Node.js API, Redis, Postgres and BullMQ, feeding rider allocation, a Claude support agent, text to SQL and an analytics MCP server', rx=24)
+def scoped(src, p):
+    m = re.match(r'<svg[^>]*viewBox="([^"]+)"[^>]*>(.*)</svg>\s*$', src, re.S)
+    vb, inner = m.group(1), m.group(2)
+    for a_, b_ in (('#141414', '#__INK__'), ('#fffaf0', PANEL), ('#FFFAF0', PANEL), ('#2c2c2c', SUB), ('#2C2C2C', SUB)): inner = inner.replace(a_, b_)
+    inner = inner.replace('#__INK__', TXT)
+    names = set(re.findall(r'\.([A-Za-z_][\w-]*)\s*[{,:\s.]', ''.join(re.findall(r'<style>(.*?)</style>', inner, re.S))))
+    names |= set(re.findall(r'@keyframes\s+([\w-]+)', inner))
+    ids = set(re.findall(r'\bid="([^"]+)"', inner))
+    def css(st):
+        st = re.sub(r'@keyframes\s+([\w-]+)', lambda m: f'@keyframes {p}{m.group(1)}', st)
+        st = re.sub(r'animation(-name)?\s*:\s*([\w-]+)', lambda m: f'animation{m.group(1) or ""}:{p}{m.group(2)}' if m.group(2) in names else m.group(0), st)
+        st = re.sub(r'\.([A-Za-z_][\w-]*)', lambda m: f'.{p}{m.group(1)}' if m.group(1) in names else m.group(0), st)
+        return st.replace('svg *', f'.{p}root *')
+    inner = re.sub(r'<style>(.*?)</style>', lambda m: '<style>' + css(m.group(1)) + '</style>', inner, flags=re.S)
+    inner = re.sub(r'class="([^"]+)"', lambda m: 'class="' + ' '.join(p + c if c in names else c for c in m.group(1).split()) + '"', inner)
+    for i in ids:
+        inner = inner.replace(f'id="{i}"', f'id="{p}{i}"').replace(f'#{i})', f'#{p}{i})').replace(f'"#{i}"', f'"#{p}{i}"')
+    return vb, inner
+
+
+def strip():
+    cols, cw, ch, pad, top = 5, 300, 330, 40, 120
+    W, H = cols * cw + 2 * pad, top + 2 * (ch + 50) + 30
+    label_text, out = '', []
+    for i, name in enumerate(CREATURES):
+        vb, inner = scoped(open(os.path.join(STRIP_SRC, f'{name}.svg')).read(), f'c{i}')
+        x, y = pad + (i % cols) * cw, top + (i // cols) * (ch + 50)
+        lab = name.replace('-', ' ').replace('rag text to sql', 'rag & text to sql').replace('aws docker', 'aws & docker').replace('payments webhooks', 'payments & webhooks').replace('queues workers', 'queues & workers')
+        label_text += lab
+        out.append(f'<svg class="c{i}root" x="{x + 20}" y="{y}" width="{cw - 40}" height="{ch - 40}" viewBox="{vb}">{inner}</svg>'
+                   f'<text x="{x + cw / 2}" y="{y + ch + 4}" text-anchor="middle" class="lab">{esc(lab)}</text>')
+    title = '// things I build (they are alive, apparently)'
+    body = panel(W, H) + f'<text x="{pad + 20}" y="70" class="t">{esc(title)}</text>' + ''.join(out)
+    css = f'svg *{{transform-box:view-box}}.lab{{font-family:JM;font-size:22px;fill:{SUB}}}.t{{font-family:JM;font-size:24px;fill:{DIM}}}'
+    return svg(W, H, body, [('JM', 'mono', 400, label_text + title)], css, 'ten animated creatures, one per thing I build', rx=24)
 
 
 # ---------------------------------------------------------------- project cards
@@ -241,7 +241,7 @@ def footer():
 
 if __name__ == '__main__':
     write('header.svg', header()); write('typing.svg', typing()); write('terminal.svg', terminal())
-    write('architecture.svg', diagram()); write('stack.svg', stack()); write('footer.svg', footer())
+    write('creatures.svg', strip()); write('stack.svg', stack()); write('footer.svg', footer())
     for i, p in enumerate(PROJECTS): write(f'card-{p[0]}.svg', card(p, i))
     for name, label, primary in [('portfolio', 'udayarora.com', True), ('linkedin', 'linkedin', False), ('resume', 'resume', False), ('email', 'email', False)]:
         write(f'btn-{name}.svg', button(label, primary))
