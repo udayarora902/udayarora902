@@ -1,10 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="uday arora, backend engineer: AI agents, MCP servers" width="100%">
-  </picture>
+  <img src="assets/header.svg" alt="Uday Arora, backend engineer: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS, AI agents" width="100%">
 </p>
-
 <p align="center">
   <img src="assets/typing.svg" alt="backend engineer · ships AI agents to production · MCP servers, RAG, text to SQL" width="80%">
 </p>
@@ -48,7 +44,7 @@ I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm t
 </table>
 
 <p align="center">
-  <img src="assets/stack.svg" alt="Stack: TypeScript, JavaScript, Python, Node.js, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+  <img src="assets/stack.svg" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
 </p>
 
 <h2 align="center">activity</h2>

@@ -41,33 +41,68 @@ def spider(cx, cy, s, ink, dot):
     return ''.join(legs) + body
 
 
-def header(dark):
+LOG = [('POST', '/v1/orders', 201, 38, ''), ('GET', '/v1/riders/nearby', 200, 21, 'geo'), ('POST', '/webhooks/razorpay', 200, 17, ''),
+       ('POST', '/v1/support/refund', 202, 142, 'agent'), ('GET', '/v1/inventory/sku', 200, 9, 'cache'), ('POST', '/v1/sql/ask', 200, 388, 'llm'),
+       ('GET', '/mcp/revenue_kpis', 200, 96, 'mcp'), ('PATCH', '/v1/orders/48213', 200, 27, ''), ('GET', '/v1/catalog', 304, 4, 'cache'),
+       ('POST', '/v1/riders/assign', 200, 44, 'geo'), ('POST', '/webhooks/gokwik', 200, 15, ''), ('GET', '/mcp/funnel_conversion', 200, 112, 'mcp'),
+       ('GET', '/v1/orders/48213/eta', 200, 12, 'cache'), ('POST', '/v1/support/escalate', 202, 61, 'agent')]
+
+
+def header():
     W, H = 1600, 440
-    bg, ink, line, sub = (INK, '#F4F2EC', '#2A3A44', '#BDB9AE') if dark else (CREAM, INK, LINE, '#3A3833')
-    tag, name, role, status = 'welcome to my github', 'uday arora', 'backend engineer · AI agents · MCP servers', 'open to backend & full stack roles · remote or Delhi NCR'
-    fonts = [('OS', 'sans', 600, tag + name), ('OL', 'sans', 300, role + status)]
-    cx, cy = 1235, 250
-    lines = ''.join(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}"/>' for y in range(44, H, 44))
-    css = ('.sp{animation:sp 5s ease-in-out infinite}@keyframes sp{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}'
-           '.leg{transform-box:view-box;animation:lg 1.6s ease-in-out infinite}.l1{animation-delay:-.8s}@keyframes lg{0%,100%{transform:rotate(0)}50%{transform:rotate(5deg)}}'
-           '.fly{animation:fly 9s linear infinite;transform-origin:1235px 250px}@keyframes fly{to{transform:rotate(360deg)}}'
-           '.dot{animation:dot 2s ease-in-out infinite}@keyframes dot{50%{opacity:.35}}'
-           'text{font-family:OL}.b{font-family:OS}')
-    body = (f'<rect width="{W}" height="{H}" fill="{bg}"/>'
-            f'<g stroke="{line}" stroke-width="1" opacity=".7">{lines}</g><line x1="72" y1="0" x2="72" y2="{H}" stroke="{PINK}" stroke-width="2" opacity=".8"/>'
-            f'<g opacity="{".55" if dark else ".9"}">{web(cx, cy, W, H, line if not dark else "#1F5B73", line if not dark else "#1F5B73", PINK)}</g>'
-            f'<g class="sp"><line x1="{cx}" y1="-40" x2="{cx}" y2="{cy - 50}" stroke="{ink}" stroke-width="2"/>{spider(cx, cy, 1.05, ink if dark else INK, bg)}</g>'
-            f'<g class="fly"><g transform="translate(1235 80)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="{PINK}"/><ellipse cx="-4" cy="-7" rx="7" ry="4" fill="{PINK}" opacity=".6"/><ellipse cx="4" cy="-7" rx="7" ry="4" fill="{PINK}" opacity=".6"/></g></g>'
-            f'<text x="110" y="150" class="b" font-size="30" fill="{PINK}">{esc(tag)}</text>'
-            f'<text x="104" y="262" class="b" font-size="124" fill="{ink}" letter-spacing="-2">{esc(name)}</text>'
-            f'<text x="110" y="316" font-size="34" fill="{sub}">{esc(role)}</text>'
-            f'<circle class="dot" cx="122" cy="373" r="10" fill="#2FBF4A"/><text x="144" y="382" font-size="24" fill="{sub}">{esc(status)}</text>')
-    return svg(W, H, body, fonts, css, 'uday arora — backend engineer', rx=30)
+    BG, PANEL, EDGE, DIM, TXT, OK = '#0B0D0E', '#121517', '#262B2F', '#6B7378', '#E9ECEE', '#4ADE80'
+    who, name, role = '$ whoami', 'Uday Arora', 'backend engineer. I build the systems behind 100K daily users.'
+    chips = ['javascript', 'node.js', 'postgres', 'redis', 'aws', 'ai agents']
+    status = 'open to backend & full stack roles · remote or Delhi NCR'
+    # left
+    cx, chip_out = 80, []
+    for c in chips:
+        cw = width(c, 20, 'mono', 500) + 30
+        js = c == 'javascript'
+        chip_out.append(f'<rect x="{cx}" y="300" width="{cw:.0f}" height="40" rx="6" fill="{YELLOW if js else "none"}" stroke="{YELLOW if js else EDGE}" stroke-width="2"/>'
+                        f'<text x="{cx + 15}" y="327" class="ch" style="fill:{INK if js else TXT}">{c}</text>')
+        cx += cw + 10
+    left = (f'<text x="80" y="104" class="m dim">{who}</text>'
+            f'<text x="74" y="208" class="nm">{name}</text>'
+            f'<text x="80" y="258" class="rl">{esc(role)}</text>' + ''.join(chip_out) +
+            f'<circle class="pulse" cx="88" cy="384" r="7" fill="{OK}"/><text x="106" y="391" class="m dim" font-size="20">{esc(status)}</text>')
+    # right: terminal tailing the access log
+    px, py, pw, ph = 980, 44, 560, 352
+    lh, top = 30, py + 70
+    rows = []
+    for k, (m, path, code, ms, tag) in enumerate(LOG + LOG):
+        y = top + 22 + k * lh
+        t = f'12:04:{(11 + k // 2) % 60:02d}'
+        tagcol = {'agent': PINK, 'llm': PINK, 'mcp': LBLUE, 'geo': YELLOW, 'cache': DIM}.get(tag, DIM)
+        rows.append(f'<text x="{px + 24}" y="{y}" class="lg"><tspan fill="{DIM}">{t}</tspan>  <tspan fill="{TXT}">{m:<5} {esc(path):<23}</tspan>'
+                    f'<tspan fill="{OK if code < 300 else LBLUE}">{code}</tspan> <tspan fill="{TXT}">{ms:>4}ms</tspan> <tspan fill="{tagcol}">{tag}</tspan></text>')
+    period = len(LOG) * lh
+    spark = [184, 171, 190, 162, 176, 188, 158, 169, 181, 166, 174, 187, 163, 172, 179, 168, 184]
+    sx0, sw = px + 24, 200
+    pts = ' '.join(f'{sx0 + i * sw / (len(spark) - 1):.1f},{py + ph - 26 - (v - 150) * 0.6:.1f}' for i, v in enumerate(spark))
+    right = (f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="10" fill="{PANEL}" stroke="{EDGE}" stroke-width="2"/>'
+             f'<line x1="{px}" y1="{py + 50}" x2="{px + pw}" y2="{py + 50}" stroke="{EDGE}" stroke-width="2"/>'
+             f'<text x="{px + 24}" y="{py + 33}" class="lg"><tspan fill="{PINK}">uday@prod</tspan><tspan fill="{TXT}">:~$ tail -f access.log</tspan></text>'
+             f'<circle class="pulse" cx="{px + pw - 30}" cy="{py + 26}" r="6" fill="{OK}"/><text x="{px + pw - 44}" y="{py + 32}" text-anchor="end" class="lg" fill="{DIM}">live</text>'
+             f'<clipPath id="logclip"><rect x="{px}" y="{top}" width="{pw}" height="{ph - 132}"/></clipPath>'
+             f'<g clip-path="url(#logclip)"><g class="scroll">{"".join(rows)}</g></g>'
+             f'<line x1="{px}" y1="{py + ph - 52}" x2="{px + pw}" y2="{py + ph - 52}" stroke="{EDGE}" stroke-width="2"/>'
+             f'<polyline points="{pts}" fill="none" stroke="{OK}" stroke-width="3" stroke-linejoin="round"/>'
+             f'<text x="{px + 244}" y="{py + ph - 18}" class="lg"><tspan fill="{DIM}">p95</tspan> <tspan fill="{TXT}">&lt; 200ms</tspan>  <tspan fill="{DIM}">users/day</tspan> <tspan fill="{TXT}">100K</tspan></text>')
+    dots = f'<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1E2326"/></pattern>'
+    css = ('.m,.ch,.lg{font-family:JM}.m{font-size:24px}.dim{fill:%s}.ch{font-size:20px;fill:%s}.lg{font-size:15.5px;white-space:pre}'
+           '.nm{font-family:OS;font-size:128px;fill:%s;letter-spacing:-4px}.rl{font-family:OL;font-size:30px;fill:#B9C0C4}'
+           '.scroll{animation:scroll %ds linear infinite}@keyframes scroll{to{transform:translateY(-%dpx)}}'
+           '.pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%%{opacity:.3}}') % (DIM, TXT, TXT, len(LOG) * 1.6, period)
+    body = f'<defs>{dots}</defs><rect width="{W}" height="{H}" fill="{BG}"/><rect width="{W}" height="{H}" fill="url(#dots)"/>' + left + right
+    logtext = ''.join(f'12:04:{i:02d}' for i in range(60)) + ''.join(f'{m} {p} {c} {ms}ms {t}' for m, p, c, ms, t in LOG)
+    fonts = [('OS', 'sans', 600, name), ('OL', 'sans', 300, role), ('JM', 'mono', 500, who + ''.join(chips) + status + 'uday@prod:~$ tail -f access.log live p95 < 200ms users/day 100K' + logtext)]
+    return svg(W, H, body, fonts, css, 'Uday Arora, backend engineer', rx=24)
 
 
 # ---------------------------------------------------------------- typing line (SMIL, no external service)
 def typing():
-    lines = ['$ backend engineer', '> ships AI agents to production', '> MCP servers · RAG · text to SQL',
+    lines = ['$ backend engineer', '> javascript, all the way down', '> ships AI agents to production', '> MCP servers · RAG · text to SQL',
              '> 100K daily users · p95 < 200ms', '> cut AWS costs by 30%']
     W, H, size, slot = 1000, 70, 34, 3.4
     cw = width('M', size, 'mono', 500)
@@ -93,7 +128,7 @@ def typing():
 def terminal():
     rows = [('p', 'whoami'), ('o', 'backend engineer · 3 yrs in production · gurugram, india'),
             ('p', 'cat now.txt'), ('o', 'sole backend dev @ LaFetch · quick commerce · 100K daily users'),
-            ('p', 'cat stack.txt'), ('s', 'node.js  typescript  postgresql  redis  aws'), ('s', 'claude api  rag  mcp  bullmq  docker  next.js'),
+            ('p', 'cat stack.txt'), ('s', 'javascript  node.js  typescript  postgresql  redis  aws'), ('s', 'claude api  rag  mcp  bullmq  docker  next.js'),
             ('p', 'uptime'), ('y', 'p95 < 200ms · aws costs −30% · ~40% tickets solved by AI')]
     W, size, lh = 1100, 26, 50
     y, out, text = 140, [], ''
@@ -223,7 +258,7 @@ def card(p):
 
 
 # ---------------------------------------------------------------- stack (skill icons, stored locally)
-STACK = 'ts,js,py,nodejs,nestjs,express,django,postgres,mongodb,redis,graphql,kafka,rabbitmq,aws,docker,githubactions,nginx,linux,react,nextjs,redux,angular,tailwind,prisma,jest,postman'
+STACK = 'js,nodejs,ts,py,nestjs,express,django,postgres,mongodb,redis,graphql,kafka,rabbitmq,aws,docker,githubactions,nginx,linux,react,nextjs,redux,angular,tailwind,prisma,jest,postman'
 
 
 def stack():
@@ -264,7 +299,7 @@ def footer():
 
 
 if __name__ == '__main__':
-    write('header-light.svg', header(False)); write('header-dark.svg', header(True))
+    write('header.svg', header())
     write('typing.svg', typing()); write('terminal.svg', terminal()); write('avatar.svg', avatar())
     write('creatures.svg', strip()); write('stack.svg', stack()); write('footer.svg', footer())
     for p in PROJECTS: write(f'card-{p[0]}.svg', card(p))
