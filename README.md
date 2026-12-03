@@ -1,56 +1,56 @@
 <p align="center">
-  <img src="assets/header.svg?v=3" alt="Uday Arora, backend engineer: JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
+  <img src="assets/header.svg?v=4" alt="Uday Arora, software engineer (backend & full stack): JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg?v=3" alt="backend engineer · javascript all the way down · ships AI agents to production" width="80%">
+  <img src="assets/typing.svg?v=4" alt="software engineer · backend & full stack · javascript all the way down · ships AI agents to production" width="80%">
 </p>
 
 <p align="center">
-  <a href="https://www.udayarora.com"><img src="assets/btn-portfolio.svg?v=3" alt="udayarora.com" height="40"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg?v=3" alt="LinkedIn" height="40"></a>&nbsp;
-  <a href="https://www.udayarora.com/uday-arora-resume.pdf"><img src="assets/btn-resume.svg?v=3" alt="Resume" height="40"></a>&nbsp;
-  <a href="mailto:udayy1013@gmail.com"><img src="assets/btn-email.svg?v=3" alt="Email" height="40"></a>
+  <a href="https://www.udayarora.com"><img src="assets/btn-portfolio.svg?v=4" alt="udayarora.com" height="40"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg?v=4" alt="LinkedIn" height="40"></a>&nbsp;
+  <a href="https://www.udayarora.com/uday-arora-resume.pdf"><img src="assets/btn-resume.svg?v=4" alt="Resume" height="40"></a>&nbsp;
+  <a href="mailto:udayy1013@gmail.com"><img src="assets/btn-email.svg?v=4" alt="Email" height="40"></a>
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg?v=3" alt="whoami: backend engineer, 3 years in production, Gurugram. Sole backend developer at LaFetch serving 100K daily users. Stack: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%">
+  <img src="assets/terminal.svg?v=4" alt="whoami: software engineer, backend and full stack, 3 years in production. Sole backend developer at LaFetch serving 100K daily users. Stack: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%">
 </p>
 
-I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
+I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
 <p align="center">
-  <img src="assets/architecture.svg?v=3" alt="How the pieces fit: clients and payment webhooks into a Node.js API, then Redis, Postgres and BullMQ, feeding rider allocation, a Claude support agent, text to SQL and an analytics MCP server" width="100%">
+  <img src="assets/creatures.svg?v=4" alt="ten animated creatures: backend systems, AI agents, MCP servers, RAG and text to SQL, queues and workers, Redis caching, payments and webhooks, real time logistics, AWS and Docker, system design" width="100%">
 </p>
 
 <h2 align="center">selected work</h2>
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=3" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=3" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=4" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=4" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=3" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=3" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=4" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=4" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=3" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=4" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/stack.svg?v=3" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+  <img src="assets/stack.svg?v=4" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/stats/streak.svg?v=3" alt="contribution streak" width="100%">
+  <img src="assets/stats/streak.svg?v=4" alt="contribution streak" width="100%">
 </p>
 <p align="center">
-  <img src="assets/stats/activity.svg?v=3" alt="contributions over the last 31 days" width="100%">
+  <img src="assets/stats/activity.svg?v=4" alt="contributions over the last 31 days" width="100%">
 </p>
 <p align="center">
-  <img src="assets/footer.svg?v=3" alt="see you in the next commit" width="100%">
+  <img src="assets/footer.svg?v=4" alt="see you in the next commit" width="100%">
 </p>
 
 <sub>All art here is generated by <code>scripts/</code> and refreshed daily by a GitHub Action. Fonts: Outfit and JetBrains Mono (SIL Open Font License).</sub>
