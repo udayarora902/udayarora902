@@ -61,13 +61,6 @@ I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm t
   <img src="assets/stats/activity.svg" alt="contributions over the last 31 days" width="100%">
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/snake-dark.svg">
-    <img src="assets/stats/snake.svg" alt="snake eating my contribution graph" width="100%">
-  </picture>
-</p>
-
-<p align="center">
   <img src="assets/footer.svg" alt="see you in the next commit" width="100%">
 </p>
 
