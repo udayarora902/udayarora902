@@ -41,19 +41,16 @@ def streaks(days):
 def streak_card(created, total, cur, longest):
     W, H = 1600, 340
     cols = [(f'{total:,}', f'contributions since {created}'), (str(cur), 'current streak (days)'), (str(longest), 'longest streak (days)')]
-    lines = ''.join(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}"/>' for y in range(40, H, 40))
-    out = [f'<rect x="4" y="4" width="{W - 8}" height="{H - 8}" rx="30" fill="{CREAM}" stroke="{INK}" stroke-width="8"/>'
-           f'<g stroke="{LINE}" stroke-width="1" opacity=".6">{lines}</g>']
+    out = [panel(W, H)]
     for i, (n, lab) in enumerate(cols):
         x = W / 6 + i * W / 3
         if i == 1:
-            out.append(f'<circle cx="{x}" cy="150" r="92" fill="{PAPER}" stroke="{PINK}" stroke-width="14"/>'
-                       f'<path d="M{x},38 C{x + 26},62 {x + 18},84 {x},92 C{x - 18},84 {x - 26},62 {x},38 Z" fill="{PINK}" stroke="{CREAM}" stroke-width="6"/>')
+            out.append(f'<circle cx="{x}" cy="150" r="92" fill="{PANEL}" stroke="{GREEN}" stroke-width="10"/>')
         out.append(f'<text x="{x}" y="178" text-anchor="middle" class="n">{n}</text><text x="{x}" y="296" text-anchor="middle" class="l">{esc(lab)}</text>')
-        if i: out.append(f'<line x1="{i * W / 3}" y1="70" x2="{i * W / 3}" y2="270" stroke="{INK}" stroke-width="3" stroke-dasharray="6 10"/>')
-    css = f'.n{{font-family:OS;font-size:78px;fill:{INK}}}.l{{font-family:OL;font-size:28px;fill:#3A3833}}'
+        if i: out.append(f'<line x1="{i * W / 3}" y1="70" x2="{i * W / 3}" y2="270" stroke="{EDGE}" stroke-width="3" stroke-dasharray="6 10"/>')
+    css = f'.n{{font-family:OS;font-size:78px;fill:{TXT}}}.l{{font-family:JM;font-size:24px;fill:{DIM}}}'
     text = ''.join(n + l for n, l in cols)
-    return svg(W, H, ''.join(out), [('OS', 'sans', 600, text), ('OL', 'sans', 400, text)], css, f'{total} contributions, {cur} day streak', rx=30)
+    return svg(W, H, ''.join(out), [('OS', 'sans', 600, text), ('JM', 'mono', 400, text)], css, f'{total} contributions, {cur} day streak', rx=24)
 
 
 def activity(days):
@@ -68,13 +65,12 @@ def activity(days):
                    f'<text x="{l - 20}" y="{H - b - (H - t - b) * k / 4 + 9:.1f}" text-anchor="end" class="ax">{round(mx * k / 4)}</text>' for k in range(5))
     xl = ''.join(f'<text x="{l + i * step:.1f}" y="{H - b + 44}" text-anchor="middle" class="ax">{d[8:]}</text>' for i, (d, _) in enumerate(last) if i % 3 == 0)
     title = 'contributions · last 31 days'
-    body = (f'<rect x="4" y="4" width="{W - 8}" height="{H - 8}" rx="30" fill="{CREAM}" stroke="{INK}" stroke-width="8"/>'
-            f'<text x="{l}" y="74" class="t">{title}</text>'
-            f'<g stroke="{INK}" stroke-opacity=".18" stroke-width="2">{grid}</g>{xl}'
-            f'<path d="{area}" fill="{PINK}" opacity=".28"/><polyline points="{line}" fill="none" stroke="{PINK}" stroke-width="6" stroke-linejoin="round"/>'
-            + ''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{INK}"/>' for x, y in pts))
-    css = f'.t{{font-family:OS;font-size:40px;fill:{INK}}}.ax{{font-family:JM;font-size:24px;fill:#3A3833}}'
-    return svg(W, H, body, [('OS', 'sans', 600, title), ('JM', 'mono', 400, '0123456789')], css, title, rx=30)
+    body = (panel(W, H) + f'<text x="{l}" y="70" class="t">// {title}</text>'
+            f'<g stroke="{EDGE}" stroke-width="2">{grid}</g>{xl}'
+            f'<path d="{area}" fill="{GREEN}" opacity=".14"/><polyline points="{line}" fill="none" stroke="{GREEN}" stroke-width="5" stroke-linejoin="round"/>'
+            + ''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{GREEN}"/>' for x, y in pts))
+    css = f'.t{{font-family:JM;font-size:24px;fill:{DIM}}}.ax{{font-family:JM;font-size:22px;fill:{DIM}}}'
+    return svg(W, H, body, [('JM', 'mono', 400, '// ' + title + '0123456789')], css, title, rx=24)
 
 
 if __name__ == '__main__':

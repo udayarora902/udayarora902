@@ -1,30 +1,26 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Uday Arora, backend engineer: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS, AI agents" width="100%">
-</p>
-<p align="center">
-  <img src="assets/typing.svg" alt="backend engineer · ships AI agents to production · MCP servers, RAG, text to SQL" width="80%">
+  <img src="assets/header.svg" alt="Uday Arora, backend engineer: JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
+  <img src="assets/typing.svg" alt="backend engineer · javascript all the way down · ships AI agents to production" width="80%">
+</p>
+
+<p align="center">
   <a href="https://www.udayarora.com"><img src="assets/btn-portfolio.svg" alt="udayarora.com" height="40"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>&nbsp;
   <a href="https://www.udayarora.com/uday-arora-resume.pdf"><img src="assets/btn-resume.svg" alt="Resume" height="40"></a>&nbsp;
   <a href="mailto:udayy1013@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"></a>
 </p>
 
-<h2 align="center">about</h2>
+<p align="center">
+  <img src="assets/terminal.svg" alt="whoami: backend engineer, 3 years in production, Gurugram. Sole backend developer at LaFetch serving 100K daily users. Stack: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%">
+</p>
 
-<table align="center">
-  <tr>
-    <td width="66%" valign="middle"><img src="assets/terminal.svg" alt="whoami: backend engineer, 3 years in production, Gurugram. Sole backend developer at LaFetch serving 100K daily users. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%"></td>
-    <td width="34%" align="center" valign="middle"><img src="assets/avatar.svg" alt="cartoon of me with glasses" width="100%"></td>
-  </tr>
-</table>
-
-I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, TypeScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
+I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
 <p align="center">
-  <img src="assets/creatures.svg" alt="ten animated creatures: backend systems, AI agents, MCP servers, RAG and text to SQL, queues and workers, Redis caching, payments and webhooks, real time logistics, AWS and Docker, system design" width="100%">
+  <img src="assets/architecture.svg" alt="How the pieces fit: clients and payment webhooks into a Node.js API, then Redis, Postgres and BullMQ, feeding rider allocation, a Claude support agent, text to SQL and an analytics MCP server" width="100%">
 </p>
 
 <h2 align="center">selected work</h2>
@@ -47,8 +43,6 @@ I'm a backend focused software engineer in Gurugram (Delhi NCR). Right now I'm t
 <p align="center">
   <img src="assets/stack.svg" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
 </p>
-
-<h2 align="center">activity</h2>
 
 <p align="center">
   <img src="assets/stats/streak.svg" alt="contribution streak" width="100%">
