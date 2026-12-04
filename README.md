@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/scene.svg?v=4" alt="pixel art: me coding at night with JavaScript on screen, a terminal tailing requests, servers humming and a cat asleep on the rack" width="100%">
+</p>
+
+<p align="center">
   <img src="assets/terminal.svg?v=4" alt="whoami: software engineer, backend and full stack, 3 years in production. Sole backend developer at LaFetch serving 100K daily users. Stack: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%">
 </p>
 
