@@ -209,7 +209,7 @@ def stack():
     W, pad, top = 1600, 64, 120
     H = int(top + ih * (W - 2 * pad) / iw + 56)
     inner = re.sub(r'^<svg[^>]*>|</svg>\s*$', '', icons.strip())
-    title, sub = '// stack', 'javascript first, everything on my resume'
+    title, sub = '// stack', 'javascript first, everything I ship with'
     body = (panel(W, H) + f'<text x="{pad}" y="70" class="t">{title}</text><text x="{W - pad}" y="70" text-anchor="end" class="s">{esc(sub)}</text>'
             f'<rect x="{pad - 8}" y="{top - 8}" width="{(W - 2 * pad) / 13 + 16:.0f}" height="{(W - 2 * pad) / 13 + 16:.0f}" rx="22" fill="none" stroke="{JS}" stroke-width="4"/>'
             f'<svg x="{pad}" y="{top}" width="{W - 2 * pad}" height="{ih * (W - 2 * pad) / iw:.0f}" viewBox="0 0 {iw} {ih}">{inner}</svg>')
@@ -241,6 +241,6 @@ if __name__ == '__main__':
     write('header.svg', header()); write('typing.svg', typing()); write('terminal.svg', terminal())
     write('creatures.svg', strip()); write('stack.svg', stack()); write('footer.svg', footer())
     for i, p in enumerate(PROJECTS): write(f'card-{p[0]}.svg', card(p, i))
-    for name, label, primary in [('portfolio', 'udayarora.com', True), ('linkedin', 'linkedin', False), ('resume', 'resume', False), ('email', 'email', False)]:
+    for name, label, primary in [('portfolio', 'udayarora.com', True), ('linkedin', 'linkedin', False), ('email', 'email', False)]:
         write(f'btn-{name}.svg', button(label, primary))
     print('art written')
