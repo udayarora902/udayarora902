@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://www.udayarora.com"><img src="assets/btn-portfolio.svg?v=4" alt="udayarora.com" height="40"></a>&nbsp;
   <a href="https://www.linkedin.com/in/udayarora30"><img src="assets/btn-linkedin.svg?v=4" alt="LinkedIn" height="40"></a>&nbsp;
-  <a href="https://www.udayarora.com/uday-arora-resume.pdf"><img src="assets/btn-resume.svg?v=4" alt="Resume" height="40"></a>&nbsp;
   <a href="mailto:udayy1013@gmail.com"><img src="assets/btn-email.svg?v=4" alt="Email" height="40"></a>
 </p>
 
@@ -45,7 +44,7 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
 </table>
 
 <p align="center">
-  <img src="assets/stack.svg?v=4" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+  <img src="assets/stack.svg?v=5" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
 </p>
 
 <p align="center">
