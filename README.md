@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=4" alt="Uday Arora, software engineer (backend & full stack): JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/typing.svg?v=4" alt="software engineer · backend & full stack · javascript all the way down · ships AI agents to production" width="80%">
+  <img src="assets/header.svg?v=7" alt="Uday Arora, software engineer (backend & full stack): JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
 </p>
 
 <p align="center">
@@ -18,28 +14,50 @@
 
 I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
-<p align="center">
-  <img src="assets/creatures.svg?v=4" alt="ten animated creatures: backend systems, AI agents, MCP servers, RAG and text to SQL, queues and workers, Redis caching, payments and webhooks, real time logistics, AWS and Docker, system design" width="100%">
-</p>
+<br>
 
-<h2 align="center">selected work</h2>
+<p align="center">
+  <img src="assets/section-work.svg?v=7" alt="01 selected work" width="100%">
+</p>
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=6" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=6" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=7" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=7" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=6" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=6" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=7" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=7" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=6" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=7" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
   </tr>
 </table>
 
+<br>
+
 <p align="center">
-  <img src="assets/stack.svg?v=6" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+  <img src="assets/section-stack.svg?v=7" alt="02 stack" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/stack.svg?v=7" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+</p>
+
+<br>
+
+<p align="center">
+  <img src="assets/section-build.svg?v=7" alt="03 things I build" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/creatures.svg?v=7" alt="ten animated creatures: backend systems, AI agents, MCP servers, RAG and text to SQL, queues and workers, Redis caching, payments and webhooks, real time logistics, AWS and Docker, system design" width="100%">
+</p>
+
+<br>
+
+<p align="center">
+  <img src="assets/section-activity.svg?v=7" alt="04 activity" width="100%">
 </p>
 
 <p align="center">
@@ -48,6 +66,7 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
 <p align="center">
   <img src="assets/stats/activity.svg?v=6" alt="contributions over the last 31 days" width="100%">
 </p>
+
 <p align="center">
   <img src="assets/footer.svg?v=4" alt="see you in the next commit" width="100%">
 </p>
