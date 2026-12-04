@@ -16,10 +16,6 @@
   <img src="assets/scene.svg?v=4" alt="pixel art: me coding at night with JavaScript on screen, a terminal tailing requests, servers humming and a cat asleep on the rack" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/terminal.svg?v=4" alt="whoami: software engineer, backend and full stack, 3 years in production. Sole backend developer at LaFetch serving 100K daily users. Stack: JavaScript, Node.js, TypeScript, PostgreSQL, Redis, AWS. p95 under 200ms, AWS costs down 30%, about 40% of support tickets solved by an AI agent." width="100%">
-</p>
-
 I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
 <p align="center">
