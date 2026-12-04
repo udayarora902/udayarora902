@@ -47,10 +47,10 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
 </p>
 
 <p align="center">
-  <img src="assets/stats/streak.svg?v=4" alt="contribution streak" width="100%">
+  <img src="assets/stats/streak.svg?v=6" alt="contribution streak" width="100%">
 </p>
 <p align="center">
-  <img src="assets/stats/activity.svg?v=4" alt="contributions over the last 31 days" width="100%">
+  <img src="assets/stats/activity.svg?v=6" alt="contributions over the last 31 days" width="100%">
 </p>
 <p align="center">
   <img src="assets/footer.svg?v=4" alt="see you in the next commit" width="100%">
