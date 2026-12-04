@@ -21,7 +21,7 @@ def header():
     cx, chip_out = 80, []
     for c in chips:
         cw = width(c, 20, 'mono', 500) + 30
-        js = c == 'javascript'
+        js = False
         chip_out.append(f'<rect x="{cx}" y="300" width="{cw:.0f}" height="40" rx="6" fill="{JS if js else "none"}" stroke="{JS if js else EDGE}" stroke-width="2"/>'
                         f'<text x="{cx + 15}" y="327" class="ch" style="fill:{INK if js else TXT}">{c}</text>')
         cx += cw + 10
@@ -36,9 +36,9 @@ def header():
     for k, (m, path, code, ms, tag) in enumerate(LOG + LOG):
         y = top + 22 + k * lh
         t = f'12:04:{(11 + k // 2) % 60:02d}'
-        tagcol = {'agent': JS, 'llm': JS, 'mcp': BLUE, 'geo': BLUE, 'cache': DIM}.get(tag, DIM)
-        rows.append(f'<text x="{px + 24}" y="{y}" class="lg"><tspan fill="{DIM}">{t}</tspan>  <tspan fill="{TXT}">{m:<5} {esc(path):<23}</tspan>'
-                    f'<tspan fill="{OK if code < 300 else BLUE}">{code}</tspan> <tspan fill="{TXT}">{ms:>4}ms</tspan> <tspan fill="{tagcol}">{tag}</tspan></text>')
+        tagcol = DIM
+        rows.append(f'<text x="{px + 24}" y="{y}" class="lg"><tspan fill="{DIM}">{t}</tspan>  <tspan fill="{DIM}">{m:<5} {esc(path):<23}</tspan>'
+                    f'<tspan fill="{OK if code < 300 else BLUE}" fill-opacity=".7">{code}</tspan> <tspan fill="{DIM}">{ms:>4}ms</tspan> <tspan fill="{tagcol}">{tag}</tspan></text>')
     period = len(LOG) * lh
     spark = [184, 171, 190, 162, 176, 188, 158, 169, 181, 166, 174, 187, 163, 172, 179, 168, 184]
     sx0, sw = px + 24, 200
@@ -142,7 +142,7 @@ def scoped(src, p):
 
 
 def strip():
-    cols, cw, ch, pad, top = 5, 300, 330, 40, 120
+    cols, cw, ch, pad, top = 5, 300, 330, 40, 60
     W, H = cols * cw + 2 * pad, top + 2 * (ch + 50) + 30
     label_text, out = '', []
     for i, name in enumerate(CREATURES):
@@ -153,7 +153,7 @@ def strip():
         out.append(f'<svg class="c{i}root" x="{x + 20}" y="{y}" width="{cw - 40}" height="{ch - 40}" viewBox="{vb}">{inner}</svg>'
                    f'<text x="{x + cw / 2}" y="{y + ch + 4}" text-anchor="middle" class="lab">{esc(lab)}</text>')
     title = '// things I build (they are alive, apparently)'
-    body = panel(W, H) + f'<text x="{pad + 20}" y="70" class="t">{esc(title)}</text>' + ''.join(out)
+    body = panel(W, H) + ''.join(out)
     css = f'svg *{{transform-box:view-box}}.lab{{font-family:JM;font-size:22px;fill:{SUB}}}.t{{font-family:JM;font-size:24px;fill:{DIM}}}'
     return svg(W, H, body, [('JM', 'mono', 400, label_text + title)], css, 'ten animated creatures, one per thing I build', rx=24)
 
@@ -186,7 +186,7 @@ def card(p, i):
         tag_out.append(f'<rect x="{tx}" y="{H - 88}" width="{tw:.0f}" height="38" rx="6" fill="{JS if js else "none"}" stroke="{JS if js else EDGE}" stroke-width="2"/>'
                        f'<text x="{tx + 15}" y="{H - 63}" class="tg" style="fill:{INK if js else SUB}">{esc(t)}</text>')
         tx += tw + 10
-    kicker = f'{i + 1:02d} · {org}'
+    kicker = org
     body = (panel(W, H) +
             f'<text x="56" y="76" class="k">{esc(kicker)}</text>'
             f'<path d="M{W - 92},84 L{W - 60},52 M{W - 86},52 H{W - 60} V78" fill="none" stroke="{SUB}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
@@ -208,14 +208,32 @@ def stack():
     url = f'https://skillicons.dev/icons?i={STACK}&perline=13&theme=dark'
     icons = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'profile-build'})).read().decode()
     iw, ih = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', icons).groups())
-    W, pad, top = 1600, 64, 120
+    W, pad, top = 1600, 64, 56
     H = int(top + ih * (W - 2 * pad) / iw + 56)
     inner = re.sub(r'^<svg[^>]*>|</svg>\s*$', '', icons.strip())
     title, sub = '// stack', 'javascript first, everything I ship with'
-    body = (panel(W, H) + f'<text x="{pad}" y="70" class="t">{title}</text><text x="{W - pad}" y="70" text-anchor="end" class="s">{esc(sub)}</text>'
+    body = (panel(W, H) +
             f'<svg x="{pad}" y="{top}" width="{W - 2 * pad}" height="{ih * (W - 2 * pad) / iw:.0f}" viewBox="0 0 {iw} {ih}">{inner}</svg>')
     css = f'.t{{font-family:JM;font-size:24px;fill:{DIM}}}.s{{font-family:JM;font-size:22px;fill:{DIM}}}'
     return svg(W, H, body, [('JM', 'mono', 400, title + sub)], css, 'JavaScript, Node.js, TypeScript, Python and more', rx=24)
+
+
+# ---------------------------------------------------------------- section labels
+SECTIONS = [('work', '01', 'selected work', 'production systems, numbers from real traffic'),
+            ('stack', '02', 'stack', 'javascript first, everything I ship with'),
+            ('build', '03', 'things I build', 'they are alive, apparently'),
+            ('activity', '04', 'activity', 'refreshed daily')]
+
+
+def section(num, title, note):
+    W, H = 1600, 120
+    body = (f'<text x="8" y="76" class="n">{num}</text><text x="64" y="80" class="h">{esc(title)}</text>'
+            f'<text x="{W - 8}" y="78" text-anchor="end" class="s">{esc(note)}</text>'
+            f'<rect class="r" x="8" y="104" width="{W - 16}" height="2"/>')
+    css = (f'.n{{font-family:JM;font-size:26px;fill:{GREEN}}}.h{{font-family:OS;font-size:52px;letter-spacing:-1px;fill:{TXT}}}'
+           f'.s{{font-family:JM;font-size:22px;fill:{DIM}}}.r{{fill:{EDGE}}}'
+           f'@media (prefers-color-scheme: light){{.h{{fill:#1F2328}}.r{{fill:#D0D7DE}}.n{{fill:#16A34A}}}}')
+    return svg(W, H, body, [('JM', 'mono', 400, num + note), ('OS', 'sans', 600, title)], css, f'{num} {title}')
 
 
 # ---------------------------------------------------------------- buttons + footer
@@ -239,9 +257,10 @@ def footer():
 
 
 if __name__ == '__main__':
-    write('header.svg', header()); write('typing.svg', typing()); write('terminal.svg', terminal())
+    write('header.svg', header())
     write('creatures.svg', strip()); write('stack.svg', stack()); write('footer.svg', footer())
     for i, p in enumerate(PROJECTS): write(f'card-{p[0]}.svg', card(p, i))
+    for key, num, title, note in SECTIONS: write(f'section-{key}.svg', section(num, title, note))
     for name, label, primary in [('portfolio', 'udayarora.com', True), ('linkedin', 'linkedin', False), ('email', 'email', False)]:
         write(f'btn-{name}.svg', button(label, primary))
     print('art written')
