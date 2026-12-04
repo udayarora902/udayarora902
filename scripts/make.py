@@ -182,7 +182,7 @@ def card(p, i):
     tx, tag_out = 56, []
     for t in tags:
         tw = width(t, 19, 'mono', 500) + 30
-        js = t == 'JavaScript'
+        js = False
         tag_out.append(f'<rect x="{tx}" y="{H - 88}" width="{tw:.0f}" height="38" rx="6" fill="{JS if js else "none"}" stroke="{JS if js else EDGE}" stroke-width="2"/>'
                        f'<text x="{tx + 15}" y="{H - 63}" class="tg" style="fill:{INK if js else SUB}">{esc(t)}</text>')
         tx += tw + 10
@@ -213,7 +213,6 @@ def stack():
     inner = re.sub(r'^<svg[^>]*>|</svg>\s*$', '', icons.strip())
     title, sub = '// stack', 'javascript first, everything I ship with'
     body = (panel(W, H) + f'<text x="{pad}" y="70" class="t">{title}</text><text x="{W - pad}" y="70" text-anchor="end" class="s">{esc(sub)}</text>'
-            f'<rect x="{pad - 8}" y="{top - 8}" width="{(W - 2 * pad) / 13 + 16:.0f}" height="{(W - 2 * pad) / 13 + 16:.0f}" rx="22" fill="none" stroke="{JS}" stroke-width="4"/>'
             f'<svg x="{pad}" y="{top}" width="{W - 2 * pad}" height="{ih * (W - 2 * pad) / iw:.0f}" viewBox="0 0 {iw} {ih}">{inner}</svg>')
     css = f'.t{{font-family:JM;font-size:24px;fill:{DIM}}}.s{{font-family:JM;font-size:22px;fill:{DIM}}}'
     return svg(W, H, body, [('JM', 'mono', 400, title + sub)], css, 'JavaScript, Node.js, TypeScript, Python and more', rx=24)

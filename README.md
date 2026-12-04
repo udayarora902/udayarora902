@@ -30,21 +30,21 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=4" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=4" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=6" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=6" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=4" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=4" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/analytics-mcp"><img src="assets/card-analytics-mcp.svg?v=6" alt="Analytics MCP Server: 14 read-only tools" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=6" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/tutcart"><img src="assets/card-tutcart.svg?v=4" alt="AI Tutor on RAG at Tutcart: manual review work down 60%" width="100%"></a></td>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=4" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/tutcart"><img src="assets/card-tutcart.svg?v=6" alt="AI Tutor on RAG at Tutcart: manual review work down 60%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=6" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/stack.svg?v=5" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
+  <img src="assets/stack.svg?v=6" alt="Stack: JavaScript, Node.js, TypeScript, Python, NestJS, Express, Django, PostgreSQL, MongoDB, Redis, GraphQL, Kafka, RabbitMQ, AWS, Docker, GitHub Actions, Nginx, Linux, React, Next.js, Redux, Angular, Tailwind, Prisma, Jest, Postman" width="100%">
 </p>
 
 <p align="center">
