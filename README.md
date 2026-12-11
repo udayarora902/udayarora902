@@ -12,7 +12,7 @@
   <img src="assets/scene.svg?v=4" alt="pixel art: me coding at night with JavaScript on screen, a terminal tailing requests, servers humming and a cat asleep on the rack" width="100%">
 </p>
 
-I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm the sole backend developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
+I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm a full stack developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
 <br>
 
@@ -22,7 +22,7 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=7" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=8" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
     <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=7" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
   </tr>
   <tr>
@@ -30,7 +30,7 @@ I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable
     <td width="50%"><a href="https://www.udayarora.com/work-pages/rider-allocation"><img src="assets/card-rider-allocation.svg?v=7" alt="Rider Allocation Engine: average assignment time down 45%" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=7" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="100%"></a></td>
+    <td colspan="2" align="center"><a href="https://www.udayarora.com/work-pages/rag-engine"><img src="assets/card-rag-engine.svg?v=7" alt="RAG Engine: hybrid search, reranking, cited answers, evals" width="50%"></a></td>
   </tr>
 </table>
 

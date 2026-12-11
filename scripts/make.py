@@ -160,7 +160,7 @@ def strip():
 
 # ---------------------------------------------------------------- project cards
 PROJECTS = [
-    ('lafetch', 'lafetch', 'Quick Commerce Backend', 'Sole backend developer for a fashion marketplace with quick commerce: orders, inventory, riders, real time delivery.',
+    ('lafetch', 'lafetch', 'Quick Commerce Backend', 'Full stack developer for a fashion marketplace with quick commerce: orders, inventory, riders, real time delivery.',
      '100K daily users', 'p95 < 200ms · AWS costs −30%', ['Node.js', 'JavaScript', 'PostgreSQL', 'Redis', 'AWS']),
     ('ai-support-agent', 'lafetch', 'AI Support Agent', 'Claude-powered agent that checks orders, starts refunds and escalates the tricky ones. Plus plain English to SQL for ops.',
      '~40% of tickets', 'resolved with no human', ['Claude API', 'BullMQ', 'Redis', 'PostgreSQL']),
