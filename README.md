@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=7" alt="Uday Arora, software engineer (backend & full stack): JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
+  <img src="assets/header.svg?v=8" alt="Uday Arora, full stack software engineer: JavaScript, Node.js, PostgreSQL, Redis, AWS, AI agents" width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <img src="assets/scene.svg?v=4" alt="pixel art: me coding at night with JavaScript on screen, a terminal tailing requests, servers humming and a cat asleep on the rack" width="100%">
 </p>
 
-I'm a software engineer in Gurugram (Delhi NCR), backend focused and comfortable across the full stack. Right now I'm a full stack developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
+I'm a full stack software engineer in Gurugram (Delhi NCR). Right now I'm a full stack developer at **[LaFetch](https://la-fetch.com/)**, a fashion marketplace with quick commerce: orders, inventory, rider allocation, payments and real time delivery on Node.js, JavaScript, PostgreSQL, Redis and AWS. Lately I've been shipping LLM features to production: a Claude powered support agent, a plain English to SQL tool and an MCP server that lets Claude answer analytics questions.
 
 I also completed **Harvard University CS50 AI** ([certificate](https://cs50.harvard.edu/certificates/7cca0337-031c-4b6c-bc41-b65becbfdb68)), building twelve projects in Python: search and minimax game agents, Bayesian inference, a Q learning agent, a TensorFlow traffic sign classifier at about 98% accuracy and an analysis of attention heads in BERT.
 
