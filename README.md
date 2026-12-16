@@ -24,7 +24,7 @@ I also completed **Harvard University CS50 AI** ([certificate](https://cs50.harv
 
 <table align="center">
   <tr>
-    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=8" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 30%" width="100%"></a></td>
+    <td width="50%"><a href="https://www.udayarora.com/work-pages/lafetch"><img src="assets/card-lafetch.svg?v=9" alt="Quick Commerce Backend: 100K daily users, p95 under 200ms, AWS costs down 35%" width="100%"></a></td>
     <td width="50%"><a href="https://www.udayarora.com/work-pages/ai-support-agent"><img src="assets/card-ai-support-agent.svg?v=7" alt="AI Support Agent: about 40% of tickets resolved with no human" width="100%"></a></td>
   </tr>
   <tr>

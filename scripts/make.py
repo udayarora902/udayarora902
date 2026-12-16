@@ -66,7 +66,7 @@ def header():
 # ---------------------------------------------------------------- typing line (SMIL, no external service)
 def typing():
     lines = ['$ software engineer', '> backend & full stack', '> javascript, all the way down', '> ships AI agents to production', '> MCP servers · RAG · text to SQL',
-             '> 100K daily users · p95 < 200ms', '> cut AWS costs by 30%']
+             '> 100K daily users · p95 < 200ms', '> cut AWS costs by 35%']
     W, H, size, slot = 1000, 70, 34, 3.4
     cw = width('M', size, 'mono', 500)
     T = slot * len(lines)
@@ -92,7 +92,7 @@ def terminal():
     rows = [('p', 'whoami'), ('o', 'software engineer · backend & full stack · 3 yrs in production'),
             ('p', 'cat now.txt'), ('o', 'sole backend dev @ LaFetch · quick commerce · 100K daily users'),
             ('p', 'cat stack.txt'), ('j', 'javascript  node.js  typescript  postgresql  redis  aws'), ('s', 'claude api  rag  mcp  bullmq  docker  next.js'),
-            ('p', 'uptime'), ('g', 'p95 < 200ms · aws costs −30% · ~40% tickets solved by AI')]
+            ('p', 'uptime'), ('g', 'p95 < 200ms · aws costs −35% · ~40% tickets solved by AI')]
     W, size, lh = 1600, 28, 50
     y, out, text = 130, [], ''
     for kind, t in rows:
@@ -161,7 +161,7 @@ def strip():
 # ---------------------------------------------------------------- project cards
 PROJECTS = [
     ('lafetch', 'lafetch', 'Quick Commerce Backend', 'Full stack developer for a fashion marketplace with quick commerce: orders, inventory, riders, real time delivery.',
-     '100K daily users', 'p95 < 200ms · AWS costs −30%', ['Node.js', 'JavaScript', 'PostgreSQL', 'Redis', 'AWS']),
+     '100K daily users', 'p95 < 200ms · AWS costs −35%', ['Node.js', 'JavaScript', 'PostgreSQL', 'Redis', 'AWS']),
     ('ai-support-agent', 'lafetch', 'AI Support Agent', 'Claude-powered agent that checks orders, starts refunds and escalates the tricky ones. Plus plain English to SQL for ops.',
      '~40% of tickets', 'resolved with no human', ['Claude API', 'BullMQ', 'Redis', 'PostgreSQL']),
     ('analytics-mcp', 'lafetch', 'Analytics MCP Server', 'Read only MCP server so the marketing team can ask Claude about revenue, funnels, carts and payment health.',
